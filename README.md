@@ -14,7 +14,9 @@
 
 <p align="center"><b>English</b> | <a href="README.fr.md">Français</a></p>
 
-![Three steps: record muscle activity, set a reference contraction as 100%, compare tasks on the same scale](docs/overview_en.svg)
+![Eight leg muscles recorded over five pedal strokes, then the same muscles averaged over one stroke](docs/overview_en.png)
+
+<p align="center"><sub>Drawn from real recordings, without any identifying information.</sub></p>
 
 ## Why
 

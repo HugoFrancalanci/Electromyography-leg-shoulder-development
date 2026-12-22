@@ -14,7 +14,9 @@
 
 <p align="center"><a href="README.md">English</a> | <b>Français</b></p>
 
-![Trois étapes : enregistrer l'activité musculaire, fixer une contraction de référence à 100 %, comparer les tâches sur la même échelle](docs/apercu_fr.svg)
+![Huit muscles de la jambe enregistrés pendant cinq coups de pédale, puis les mêmes muscles moyennés sur un tour](docs/apercu_fr.png)
+
+<p align="center"><sub>Figure tracée à partir de vrais enregistrements, sans aucune information identifiante.</sub></p>
 
 ## Pourquoi
 
