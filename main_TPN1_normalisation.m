@@ -130,16 +130,20 @@
 %       NB : une méthode qui réduit la variabilité n'est pas « meilleure »
 %       en soi (Burden 2010 : compromis variabilité / fiabilité ; les
 %       méthodes intra-tâche effacent l'information d'intensité).
+%    C5 Méthodes sous-maximales entre elles (la MVC sert d'étalon) : ICC(2,1),
+%       CV intra-sujet, Spearman avec la MVC et dispersion du %MVC entre
+%       sujets, par muscle ; test de cfg.methodeTestee contre les autres
+%       (Wilcoxon apparié sur le CV intra-sujet, Holm).
 %
 % 6. Sorties (results/)
 %    TPN1_resultats_SAIN.xlsx : un onglet par tableau (voir fin du script)
 %    TPN1_resultats_SAIN.mat  : toutes les tables + cfg
 %    TPN1_journal_SAIN.txt    : décisions de nettoyage et avertissements
-%    figures/F1..F4 + figures/QC/QC_Pxx (pic RMS par essai et capteur)
+%    figures/F1..F5 + figures/QC/QC_Pxx (pic RMS par essai et capteur)
 %
 % Limites à garder en tête : n = 8 (IC des ICC larges, puissance faible des
-% tests) ; une seule session (pas de fiabilité inter-session) ; muscles et
-% consignes non documentés dans les données.
+% tests) ; une seule session (pas de fiabilité inter-session) ; pourcentage
+% de la charge relative et positions des MVC à confirmer.
 %
 % Références : Besomi et al. 2020 (CEDE, J Electromyogr Kinesiol) ;
 % Burden 2010 (J Electromyogr Kinesiol 20:1023-35) ; Halaki & Ginn 2012
