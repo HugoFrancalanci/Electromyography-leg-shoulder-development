@@ -124,3 +124,7 @@ Comments and console messages are in French.
 - Besomi M, et al. Consensus for experimental design in electromyography (CEDE) project: amplitude normalization matrix. *J Electromyogr Kinesiol*, 2020.
 - Burden A. How should we normalize electromyograms obtained from healthy participants? What we have learned from over 25 years of research. *J Electromyogr Kinesiol*, 2010;20(6):1023-1035.
 - Halaki M, Ginn K. Normalization of EMG signals: to normalize or not to normalize and what to normalize to? *Computational Intelligence in Electromyography Analysis*, InTech, 2012.
+
+## License
+
+[CC BY-NC 4.0](LICENSE.md): reuse with credit to the author, no commercial use.
