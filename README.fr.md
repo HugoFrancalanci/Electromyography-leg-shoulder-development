@@ -16,8 +16,6 @@
 
 ![Huit muscles de la jambe enregistrés pendant cinq coups de pédale, puis les mêmes muscles moyennés sur un tour](docs/apercu_fr.png)
 
-<p align="center"><sub>Figure tracée à partir de vrais enregistrements, sans aucune information identifiante.</sub></p>
-
 ## Pourquoi
 
 L'amplitude EMG dépend de l'électrode, de la peau et du muscle. Pour comparer des muscles, des personnes ou des séances, on l'exprime en pourcentage d'une contraction de référence, en général une MVC.

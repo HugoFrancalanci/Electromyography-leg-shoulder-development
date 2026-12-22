@@ -16,8 +16,6 @@
 
 ![Eight leg muscles recorded over five pedal strokes, then the same muscles averaged over one stroke](docs/overview_en.png)
 
-<p align="center"><sub>Drawn from real recordings, without any identifying information.</sub></p>
-
 ## Why
 
 EMG amplitude depends on the electrode, the skin and the muscle. To compare muscles, people or sessions, it is expressed as a percentage of a reference contraction, usually an MVC.
